@@ -22,6 +22,27 @@ let decision = null;
 
 const $ = id => document.getElementById(id);
 
+
+// ---------- PASSWORD VISIBILITY ----------
+function togglePassword(inputId, button) {
+    const passwordInput = document.getElementById(inputId);
+
+    const eyeOpen = button.querySelector(".eye-open");
+    const eyeClosed = button.querySelector(".eye-closed");
+
+    const isPasswordHidden = passwordInput.type === "password";
+
+    passwordInput.type = isPasswordHidden ? "text" : "password";
+
+    eyeOpen.classList.toggle("hidden", isPasswordHidden);
+    eyeClosed.classList.toggle("hidden", !isPasswordHidden);
+
+    button.setAttribute(
+        "aria-label",
+        isPasswordHidden ? "Hide password" : "Show password"
+    );
+}
+
 // ---------- BASIC HELPERS ----------
 async function api(action, data = {}) {
   let res;

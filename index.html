@@ -34,7 +34,25 @@
         <label for="loginId">Student ID or school email</label>
         <input id="loginId" required placeholder="Student ID or school email">
         <label for="loginPassword">Password</label>
-        <input id="loginPassword" type="password" required placeholder="Enter your password">
+<div class="password-wrapper">
+    <input id="loginPassword" type="password" required placeholder="Enter your password">
+
+    <button type="button" class="password-toggle"
+        onclick="togglePassword('loginPassword', this)"
+        aria-label="Show password">
+
+        <svg class="eye-open" viewBox="0 0 24 24">
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+            <circle cx="12" cy="12" r="3"/>
+        </svg>
+
+        <svg class="eye-closed hidden" viewBox="0 0 24 24">
+            <path d="M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8"/>
+            <path d="M9.9 5.2A10.8 10.8 0 0 1 12 5c6.4 0 10 7 10 7a16 16 0 0 1-3.1 3.9M6.2 6.2C3.5 8 2 12 2 12s3.6 7 10 7c1.5 0 2.8-.4 4-1"/>
+        </svg>
+
+    </button>
+</div>
         <button class="btn primary full" type="submit">Log in</button>
         <p class="form-note">New here? <a href="#" onclick="switchAuth('register');return false">Create an account</a></p>
       </form>
@@ -49,9 +67,46 @@
         <label for="regEmail">School email</label>
         <input id="regEmail" type="email" required maxlength="120" placeholder="you@school.edu">
         <label for="regPassword">Password</label>
-        <input id="regPassword" type="password" minlength="6" required placeholder="At least 6 characters">
-        <label for="regConfirm">Confirm password</label>
-        <input id="regConfirm" type="password" required placeholder="Repeat password">
+
+<div class="password-wrapper">
+    <input id="regPassword" type="password" minlength="6" required placeholder="At least 6 characters">
+
+    <button type="button" class="password-toggle"
+        onclick="togglePassword('regPassword', this)"
+        aria-label="Show password">
+
+        <svg class="eye-open" viewBox="0 0 24 24">
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+            <circle cx="12" cy="12" r="3"/>
+        </svg>
+
+        <svg class="eye-closed hidden" viewBox="0 0 24 24">
+            <path d="M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8"/>
+            <path d="M9.9 5.2A10.8 10.8 0 0 1 12 5c6.4 0 10 7 10 7a16 16 0 0 1-3.1 3.9M6.2 6.2C3.5 8 2 12 2 12s3.6 7 10 7c1.5 0 2.8-.4 4-1"/>
+        </svg>
+    </button>
+</div>
+
+<label for="regConfirm">Confirm password</label>
+
+<div class="password-wrapper">
+    <input id="regConfirm" type="password" required placeholder="Repeat password">
+
+    <button type="button" class="password-toggle"
+        onclick="togglePassword('regConfirm', this)"
+        aria-label="Show password">
+
+        <svg class="eye-open" viewBox="0 0 24 24">
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+            <circle cx="12" cy="12" r="3"/>
+        </svg>
+
+        <svg class="eye-closed hidden" viewBox="0 0 24 24">
+            <path d="M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8"/>
+            <path d="M9.9 5.2A10.8 10.8 0 0 1 12 5c6.4 0 10 7 10 7a16 16 0 0 1-3.1 3.9M6.2 6.2C3.5 8 2 12 2 12s3.6 7 10 7c1.5 0 2.8-.4 4-1"/>
+        </svg>
+    </button>
+</div>
         <button class="btn primary full" type="submit">Create account</button>
         <p class="form-note">Already registered? <a href="#" onclick="switchAuth('login');return false">Log in</a></p>
       </form>
